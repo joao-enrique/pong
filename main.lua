@@ -1,6 +1,3 @@
--- main.lua
--- Ponto de entrada. Apenas repassa os eventos do LÖVE para o gerenciador de estados.
-
 local Audio = require("src.core.audio")
 local StateManager = require("src.core.state_manager")
 
