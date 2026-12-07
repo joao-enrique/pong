@@ -1,13 +1,13 @@
--- src/config/settings.lua
--- Todas as constantes do jogo ficam aqui. Quer deixar o jogo mais rápido,
--- a raquete maior ou mudar as cores? Altere apenas este arquivo.
-
 local Settings = {}
 
 Settings.window = {
     title = "Pong",
     width = 800,
     height = 600,
+    fullscreen = true,
+    resizable = true,
+    minWidth = 400,
+    minHeight = 300,
 }
 
 -- Cores no formato {r, g, b, a} com valores de 0 a 1
@@ -59,11 +59,11 @@ Settings.fonts = {
     title = 96,
 }
 
--- Teclas (nomes do LÖVE: https://love2d.org/wiki/KeyConstant)
 Settings.controls = {
     player1 = { up = "w", down = "s" },
     player2 = { up = "up", down = "down" },
     pause = "p",
+    fullscreen = "f11",
     back = "escape",
     confirm = { "return", "space" },
 }
