@@ -1,6 +1,3 @@
--- src/states/menu.lua
--- Tela inicial.
-
 local Settings = require("src.config.settings")
 local Audio = require("src.core.audio")
 local StateManager = require("src.core.state_manager")

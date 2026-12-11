@@ -1,6 +1,3 @@
--- src/states/gameover.lua
--- Tela de fim de partida.
-
 local Settings = require("src.config.settings")
 local StateManager = require("src.core.state_manager")
 local HUD = require("src.ui.hud")

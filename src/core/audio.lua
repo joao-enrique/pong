@@ -1,8 +1,3 @@
--- src/core/audio.lua
--- Gera efeitos sonoros simples (onda quadrada) por código,
--- então o jogo não precisa de nenhum arquivo de áudio.
--- Para usar seus próprios sons, troque createTone por love.audio.newSource("caminho.wav", "static").
-
 local Settings = require("src.config.settings")
 
 local SAMPLE_RATE = 44100

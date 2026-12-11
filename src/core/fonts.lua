@@ -1,8 +1,3 @@
--- src/core/fonts.lua
--- Carrega as fontes uma única vez e reaproveita (cache).
--- As fontes são renderizadas na resolução real da tela (dpiscale), então o
--- texto fica nítido mesmo quando o jogo é ampliado.
-
 local Settings = require("src.config.settings")
 
 local Fonts = {
@@ -21,7 +16,8 @@ end
 function Fonts.get(name)
     if not Fonts.cache[name] then
         local size = assert(Settings.fonts[name], "Fonte desconhecida: " .. tostring(name))
-        Fonts.cache[name] = love.graphics.newFont(size, "normal", Fonts.scale)
+        Fonts.cache[name] = love.graphics.newFont("src/core/Silkscreen-Bold.ttf", size, "normal", Fonts.scale)
+        Fonts.cache[name]:setFilter("nearest", "nearest")
     end
     return Fonts.cache[name]
 end

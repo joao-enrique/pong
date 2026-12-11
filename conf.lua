@@ -13,7 +13,6 @@ function love.conf(t)
     t.window.minheight = Settings.window.minHeight
     t.window.vsync = 1
 
-    -- Módulos que o jogo não usa (inicia mais rápido)
     t.modules.physics = false
     t.modules.joystick = false
     t.modules.video = false

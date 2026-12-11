@@ -1,7 +1,3 @@
--- src/controllers/ai_controller.lua
--- CPU simples: persegue a bola quando ela vem em sua direção
--- e volta para o centro quando ela se afasta.
-
 local Settings = require("src.config.settings")
 
 local AIController = {}

@@ -54,9 +54,9 @@ Settings.court = {
 -- Tamanhos de fonte
 Settings.fonts = {
     small = 18,
-    medium = 30,
-    large = 64,
-    title = 96,
+    medium = 37,
+    large = 75,
+    title = 99,
 }
 
 Settings.controls = {

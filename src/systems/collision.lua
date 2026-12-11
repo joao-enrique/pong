@@ -1,6 +1,3 @@
--- src/systems/collision.lua
--- Funções de colisão. Qualquer objeto com x, y, width e height funciona.
-
 local Collision = {}
 
 function Collision.aabb(a, b)

@@ -1,8 +1,3 @@
--- src/core/state_manager.lua
--- Gerencia qual "tela" (estado) está ativa: menu, jogo, fim de jogo...
--- Cada estado é uma tabela com os métodos opcionais:
---   enter(...), exit(), update(dt), draw(), keypressed(key)
-
 local StateManager = {
     states = {},
     current = nil,

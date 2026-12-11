@@ -1,6 +1,3 @@
--- src/entities/ball.lua
--- Bola: movimento, rebatida nas paredes e nas raquetes.
-
 local Settings = require("src.config.settings")
 
 local Ball = {}

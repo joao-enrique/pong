@@ -1,6 +1,3 @@
--- src/ui/hud.lua
--- Elementos visuais reutilizáveis: quadra, placar, textos centralizados.
-
 local Settings = require("src.config.settings")
 local Fonts = require("src.core.fonts")
 

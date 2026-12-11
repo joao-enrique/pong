@@ -1,7 +1,3 @@
--- main.lua
--- Ponto de entrada. Repassa os eventos do LÖVE para o gerenciador de estados
--- e cuida da escala da tela.
-
 local Audio = require("src.core.audio")
 local Fonts = require("src.core.fonts")
 local Screen = require("src.core.screen")
@@ -38,6 +34,7 @@ end
 
 function love.draw()
     Screen.draw(StateManager.draw)
+    love.graphics.setBackgroundColor(Settings.colors.background)
 end
 
 function love.keypressed(key)

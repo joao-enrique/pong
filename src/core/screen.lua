@@ -1,8 +1,3 @@
--- src/core/screen.lua
--- Resolução virtual: o jogo é desenhado em Settings.window.width x height e
--- esta classe escala tudo para caber em qualquer janela/monitor, mantendo a
--- proporção (com barras pretas quando necessário).
-
 local Settings = require("src.config.settings")
 
 local Screen = {

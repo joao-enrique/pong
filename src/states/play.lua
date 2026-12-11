@@ -1,6 +1,3 @@
--- src/states/play.lua
--- A partida em si: junta entidades, controllers, colisão e placar.
-
 local Settings = require("src.config.settings")
 local Audio = require("src.core.audio")
 local StateManager = require("src.core.state_manager")

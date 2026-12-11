@@ -1,6 +1,3 @@
--- src/controllers/player_controller.lua
--- Controla uma raquete com o teclado.
-
 local PlayerController = {}
 PlayerController.__index = PlayerController
 

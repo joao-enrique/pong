@@ -1,7 +1,3 @@
--- src/entities/paddle.lua
--- Raquete. Ela não sabe quem a controla: um controller só define `direction`
--- (-1 = sobe, 0 = parada, 1 = desce).
-
 local Settings = require("src.config.settings")
 
 local Paddle = {}
